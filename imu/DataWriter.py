@@ -162,7 +162,7 @@ class DataWriter(ContextManager):
 
     def write_data(self, data: IMUData):
         data.recorded_at_time_ms = int(time.time_ns() / 1e6)
-        self._output_to_csv(data)
+       #self._output_to_csv(data)
 
         if self.mqtt_client:
             self._output_mqtt(data)
