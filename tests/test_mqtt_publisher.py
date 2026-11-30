@@ -2,8 +2,8 @@
 import unittest
 from unittest.mock import Mock, patch
 
-from your_package.your_file import DataWriter, PahoClientAdapter
-from your_package.your_file import mqtt
+from imu.DataWriter import DataWriter, PahoClientAdapter
+from imu.DataWriter import mqtt
 
 
 class TestMQTTPublisher(unittest.TestCase):
